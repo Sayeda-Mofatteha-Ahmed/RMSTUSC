@@ -1,2 +1,3 @@
 # RMSTUSCIENCECLUB
-Live view:  https://mohammadkamrulhassan.github.io/RMSTUSC/
+Live view:  https://sayeda-mofatteha-ahmed.github.io/RMSTUSC/
+
